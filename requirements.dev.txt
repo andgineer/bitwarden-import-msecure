@@ -143,10 +143,10 @@ six==1.17.0
     # via python-dateutil
 snowballstemmer==3.0.1
     # via pydocstyle
-toml==0.10.2
-    # via -r requirements.dev.in
 tomli==2.4.1
     # via zensical
+tomli-w==1.2.0
+    # via -r requirements.dev.in
 trove-classifiers==2026.5.7.17
     # via hatchling
 virtualenv==21.3.2

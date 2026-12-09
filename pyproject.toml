@@ -1,19 +1,37 @@
 [build-system]
-requires = [ "hatchling",]
+requires = [
+    "hatchling",
+]
 build-backend = "hatchling.build"
 
 [project]
 name = "bitwarden-import-msecure"
-dynamic = [ "version",]
+dynamic = [
+    "version",
+]
 description = "Migration from mSecure to Bitwarden"
-keywords = [ "bitwarden", "mSecure", "migration", "export", "passwords", "import",]
-classifiers = [ "Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent",]
+keywords = [
+    "bitwarden",
+    "mSecure",
+    "migration",
+    "export",
+    "passwords",
+    "import",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
 readme = "README.md"
 requires-python = ">=3.9"
-dependencies = [ "click", "rich-click",]
-[[project.authors]]
-name = "Andrey Sorokin"
-email = "andrey@sorokin.engineer"
+dependencies = [
+    "click",
+    "rich-click",
+]
+authors = [
+    { name = "Andrey Sorokin", email = "andrey@sorokin.engineer" },
+]
 
 [project.license]
 file = "LICENSE.txt"
@@ -28,14 +46,17 @@ bitwarden-import-msecure = "bitwarden_import_msecure.main:bitwarden_import_msecu
 [tool.setuptools]
 packages = "find:"
 
-[tool.ruff]
-line-length = 99
-
 [tool.setuptools.package-dir]
 "" = "src"
 
 [tool.setuptools.manifest]
-include = [ "README.md", "LICENSE.txt",]
+include = [
+    "README.md",
+    "LICENSE.txt",
+]
+
+[tool.ruff]
+line-length = 99
 
 [tool.hatch.version]
 path = "src/bitwarden_import_msecure/__about__.py"
